@@ -1,0 +1,4 @@
+git -v
+gitinit
+git init
+git log
