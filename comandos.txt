@@ -1,0 +1,5 @@
+git diff
+git status
+git init
+git log
+git -v
